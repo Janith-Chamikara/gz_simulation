@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<sdf version="1.7">
+    <model name="cave_tunnel_0">
+        <static>true</static>
+        <link name="link">
+            <pose>0 0 0 0 0 0</pose>
+            <collision name="collision">
+                <geometry>
+                    <mesh>
+                        <uri>meshes/mesh.obj</uri>
+                    </mesh>
+                </geometry>
+            </collision>
+            <visual name='CaveWall_visual'>
+                    <geometry>
+                      <mesh>
+                        <uri>meshes/mesh.obj</uri>
+                      </mesh>
+                    </geometry>
+                    
+                <!-- <material>
+                  <diffuse>1 1 1 1</diffuse>
+                  <specular>1 1 1 1</specular>
+                  <pbr>
+                    <metal>
+                      <albedo_map>https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/Cave Straight Type A/tip/files/materials/textures/CaveWall_Albedo.jpg</albedo_map>
+                      <normal_map>https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/Cave Straight Type A/tip/files/materials/textures/CaveWall_Normal.jpg</normal_map>
+                      <roughness_map>https://fuel.ignitionrobotics.org/1.0/OpenRobotics/models/Cave Straight Type A/tip/files/materials/textures/CaveWall_Roughness.jpg</roughness_map>
+                    </metal>
+                  </pbr>
+                  <script>
+                    <uri>file:///home/lorenzo/.ignition/fuel/fuel.ignitionrobotics.org/openrobotics/models/cave%20starting%20area%20type%20b/7/materials/scripts/</uri>
+                    <uri>materials/textures/</uri>
+                    <name>CaveTile/CaveWall_Diffuse</name>
+                  </script>
+                </material> -->
+                 
+            </visual> 
+        </link>
+    </model>
+</sdf>
